@@ -76,7 +76,4 @@ app.*.map.json
 # Generated plugin registrant files
 **/GeneratedPluginRegistrant.*
 node_modules
-.env
-.env.*
-.env.local
-.env.production
+config.bat
